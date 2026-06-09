@@ -1,0 +1,6 @@
+Smart TV link after upload:
+
+https://smartzkth-max.github.io/Bryan-Daily-Quiz/bryan-50-math-practice/
+
+Upload folder to repo root:
+smartzkth-max/Bryan-Daily-Quiz
