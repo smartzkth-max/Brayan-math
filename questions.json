@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "topic": "Whole Numbers",
+    "level": "Easy",
+    "q": "Write four thousand and ninety in numerals.",
+    "choices": [
+      "4090",
+      "4900",
+      "4009",
+      "490"
+    ],
+    "a": "4090",
+    "hint": "Four thousand is 4000. Ninety is 90.",
+    "explanation": "4000 + 90 = 4090."
+  },
+  {
+    "id": 2,
+    "topic": "Number Patterns",
+    "level": "Easy",
+    "q": "Find the missing number: 6318, 6218, 6118, ___, 5918, 5818.",
+    "choices": [
+      "6018",
+      "6008",
+      "6028",
+      "6108"
+    ],
+    "a": "6018",
+    "hint": "The numbers decrease by 100 each time.",
+    "explanation": "6318 - 100 = 6218, 6218 - 100 = 6118, so 6118 - 100 = 6018."
+  },
+  {
+    "id": 3,
+    "topic": "Multiplication",
+    "level": "Easy",
+    "q": "What is 23 × 2?",
+    "choices": [
+      "46",
+      "42",
+      "56",
+      "36"
+    ],
+    "a": "46",
+    "hint": "Double 23.",
+    "explanation": "23 × 2 = 46."
+  },
+  {
+    "id": 4,
+    "topic": "Multiplication",
+    "level": "Easy",
+    "q": "What is 201 × 4?",
+    "choices": [
+      "804",
+      "800",
+      "824",
+      "604"
+    ],
+    "a": "804",
+    "hint": "Multiply 200 and 1 by 4 separately.",
+    "explanation": "201 × 4 = (200 × 4) + (1 × 4) = 800 + 4 = 804."
+  },
+  {
+    "id": 5,
+    "topic": "Multiplication",
+    "level": "Easy",
+    "q": "What is 610 × 8?",
+    "choices": [
+      "4880",
+      "4088",
+      "4808",
+      "4680"
+    ],
+    "a": "4880",
+    "hint": "61 × 8 = 488, then add one zero.",
+    "explanation": "610 × 8 = 4880."
+  },
+  {
+    "id": 6,
+    "topic": "Multiplication",
+    "level": "Medium",
+    "q": "Find the product of 1211 and 4.",
+    "choices": [
+      "4844",
+      "4484",
+      "4824",
+      "4448"
+    ],
+    "a": "4844",
+    "hint": "Multiply each place value by 4.",
+    "explanation": "1211 × 4 = 4844."
+  },
+  {
+    "id": 7,
+    "topic": "Multiplication",
+    "level": "Medium",
+    "q": "What is 975 × 11?",
+    "choices": [
+      "10725",
+      "9750",
+      "10825",
+      "10625"
+    ],
+    "a": "10725",
+    "hint": "11 means 10 + 1.",
+    "explanation": "975 × 11 = 975 × 10 + 975 = 9750 + 975 = 10725."
+  },
+  {
+    "id": 8,
+    "topic": "Multiplication",
+    "level": "Medium",
+    "q": "What is 54 × 13?",
+    "choices": [
+      "702",
+      "672",
+      "720",
+      "592"
+    ],
+    "a": "702",
+    "hint": "13 means 10 + 3.",
+    "explanation": "54 × 13 = 54 × 10 + 54 × 3 = 540 + 162 = 702."
+  },
+  {
+    "id": 9,
+    "topic": "Multiplication",
+    "level": "Hard",
+    "q": "What is 67 × 79?",
+    "choices": [
+      "5293",
+      "5393",
+      "5263",
+      "5193"
+    ],
+    "a": "5293",
+    "hint": "Use 79 = 80 - 1.",
+    "explanation": "67 × 79 = 67 × 80 - 67 = 5360 - 67 = 5293."
+  },
+  {
+    "id": 10,
+    "topic": "Division",
+    "level": "Easy",
+    "q": "What is 48 ÷ 2?",
+    "choices": [
+      "24",
+      "22",
+      "26",
+      "20"
+    ],
+    "a": "24",
+    "hint": "Half of 48.",
+    "explanation": "48 ÷ 2 = 24."
+  },
+  {
+    "id": 11,
+    "topic": "Division",
+    "level": "Medium",
+    "q": "What is 8624 ÷ 2?",
+    "choices": [
+      "4312",
+      "4321",
+      "4213",
+      "4412"
+    ],
+    "a": "4312",
+    "hint": "Divide each place by 2.",
+    "explanation": "8624 ÷ 2 = 4312."
+  },
+  {
+    "id": 12,
+    "topic": "Division",
+    "level": "Medium",
+    "q": "What is 2005 ÷ 5?",
+    "choices": [
+      "401",
+      "410",
+      "405",
+      "400"
+    ],
+    "a": "401",
+    "hint": "5 × 401 = 2005.",
+    "explanation": "2005 ÷ 5 = 401."
+  },
+  {
+    "id": 13,
+    "topic": "Division with Remainder",
+    "level": "Hard",
+    "q": "What is 6389 ÷ 3?",
+    "choices": [
+      "2129 R2",
+      "2129 R1",
+      "2130 R2",
+      "2029 R2"
+    ],
+    "a": "2129 R2",
+    "hint": "3 × 2129 = 6387.",
+    "explanation": "6389 ÷ 3 = 2129 remainder 2 because 2129 × 3 = 6387 and 6389 - 6387 = 2."
+  },
+  {
+    "id": 14,
+    "topic": "Division with Remainder",
+    "level": "Hard",
+    "q": "What is 9280 ÷ 7?",
+    "choices": [
+      "1325 R5",
+      "1325 R3",
+      "1324 R5",
+      "1335 R5"
+    ],
+    "a": "1325 R5",
+    "hint": "7 × 1325 = 9275.",
+    "explanation": "9280 ÷ 7 = 1325 remainder 5 because 9280 - 9275 = 5."
+  },
+  {
+    "id": 15,
+    "topic": "Word Problems",
+    "level": "Easy",
+    "q": "Gabby earns $15 an hour. How much does he earn in 12 hours?",
+    "choices": [
+      "$180",
+      "$150",
+      "$170",
+      "$190"
+    ],
+    "a": "$180",
+    "hint": "Multiply dollars per hour by number of hours.",
+    "explanation": "15 × 12 = 180. Gabby earns $180."
+  },
+  {
+    "id": 16,
+    "topic": "Multiplication",
+    "level": "Easy",
+    "q": "What is 560 × 2?",
+    "choices": [
+      "1120",
+      "1020",
+      "1160",
+      "1200"
+    ],
+    "a": "1120",
+    "hint": "Double 560.",
+    "explanation": "560 × 2 = 1120."
+  },
+  {
+    "id": 17,
+    "topic": "Model Word Problems",
+    "level": "Hard",
+    "q": "The difference between two numbers is 1356. The greater number is 4 times the smaller number. What is the smaller number?",
+    "choices": [
+      "452",
+      "339",
+      "678",
+      "356"
+    ],
+    "a": "452",
+    "hint": "The difference is 3 equal parts.",
+    "explanation": "Greater = 4 parts, smaller = 1 part. Difference = 3 parts = 1356. 1 part = 1356 ÷ 3 = 452."
+  },
+  {
+    "id": 18,
+    "topic": "Model Word Problems",
+    "level": "Hard",
+    "q": "The sum of two numbers is 8652. The difference is 652. What is the smaller number?",
+    "choices": [
+      "4000",
+      "4652",
+      "4326",
+      "3674"
+    ],
+    "a": "4000",
+    "hint": "Smaller number = (sum - difference) ÷ 2.",
+    "explanation": "Smaller = (8652 - 652) ÷ 2 = 8000 ÷ 2 = 4000."
+  },
+  {
+    "id": 19,
+    "topic": "Length",
+    "level": "Easy",
+    "q": "Express 1007 cm in metres and centimetres.",
+    "choices": [
+      "10 m 7 cm",
+      "1 m 7 cm",
+      "100 m 7 cm",
+      "10 m 70 cm"
+    ],
+    "a": "10 m 7 cm",
+    "hint": "100 cm = 1 m.",
+    "explanation": "1007 cm = 1000 cm + 7 cm = 10 m 7 cm."
+  },
+  {
+    "id": 20,
+    "topic": "Money",
+    "level": "Easy",
+    "q": "Zarimah had $50. She received $20.45 change after buying a T-shirt. How much did the T-shirt cost?",
+    "choices": [
+      "$29.55",
+      "$30.55",
+      "$20.45",
+      "$28.55"
+    ],
+    "a": "$29.55",
+    "hint": "Cost = money paid - change.",
+    "explanation": "$50.00 - $20.45 = $29.55."
+  },
+  {
+    "id": 21,
+    "topic": "Volume",
+    "level": "Easy",
+    "q": "A pail of water is poured into two beakers. One has 850 mL and the other has 500 mL. What was the volume of water in the pail?",
+    "choices": [
+      "1350 mL",
+      "1250 mL",
+      "1300 mL",
+      "1450 mL"
+    ],
+    "a": "1350 mL",
+    "hint": "Add the two volumes.",
+    "explanation": "850 mL + 500 mL = 1350 mL."
+  },
+  {
+    "id": 22,
+    "topic": "Comparison Word Problems",
+    "level": "Medium",
+    "q": "There are 8 packets of balloons. Each packet has 11 yellow balloons and 19 red balloons. How many more red balloons than yellow balloons are there altogether?",
+    "choices": [
+      "64",
+      "72",
+      "80",
+      "56"
+    ],
+    "a": "64",
+    "hint": "Find the difference in one packet first.",
+    "explanation": "In one packet, 19 - 11 = 8 more red balloons. In 8 packets, 8 × 8 = 64."
+  },
+  {
+    "id": 23,
+    "topic": "Money",
+    "level": "Easy",
+    "q": "Lionel has $22. Books cost $4 each. How many books can he buy at most?",
+    "choices": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "a": "5",
+    "hint": "Find how many groups of 4 are in 22.",
+    "explanation": "22 ÷ 4 = 5 remainder 2. He can buy 5 books at most."
+  },
+  {
+    "id": 24,
+    "topic": "Subtraction",
+    "level": "Easy",
+    "q": "Serene had 546 stickers. Rachel had 260 fewer stickers than Serene. How many stickers did Rachel have?",
+    "choices": [
+      "286",
+      "806",
+      "296",
+      "276"
+    ],
+    "a": "286",
+    "hint": "Fewer means subtract.",
+    "explanation": "546 - 260 = 286."
+  },
+  {
+    "id": 25,
+    "topic": "Age Word Problems",
+    "level": "Easy",
+    "q": "Leon is 14 years old. His father is thrice as old as he is now. How old will his father be in 6 years time?",
+    "choices": [
+      "48",
+      "42",
+      "46",
+      "50"
+    ],
+    "a": "48",
+    "hint": "Find father age now first.",
+    "explanation": "Father age now = 14 × 3 = 42. In 6 years: 42 + 6 = 48."
+  },
+  {
+    "id": 26,
+    "topic": "Time",
+    "level": "Medium",
+    "q": "Ryan starts homework at 6:35 p.m. He spends 1 h 20 min. What time does he finish?",
+    "choices": [
+      "7:55 p.m.",
+      "7:45 p.m.",
+      "8:05 p.m.",
+      "6:55 p.m."
+    ],
+    "a": "7:55 p.m.",
+    "hint": "Add 1 hour, then add 20 minutes.",
+    "explanation": "6:35 p.m. + 1 hour = 7:35 p.m. Then + 20 minutes = 7:55 p.m."
+  },
+  {
+    "id": 27,
+    "topic": "Time",
+    "level": "Medium",
+    "q": "A lesson starts at 3:45 p.m. and lasts 1 h 25 min. What time does it end?",
+    "choices": [
+      "5:10 p.m.",
+      "4:70 p.m.",
+      "5:00 p.m.",
+      "5:20 p.m."
+    ],
+    "a": "5:10 p.m.",
+    "hint": "3:45 + 1 hour = 4:45. Add 25 minutes.",
+    "explanation": "3:45 p.m. + 1 h = 4:45 p.m. 4:45 p.m. + 25 min = 5:10 p.m."
+  },
+  {
+    "id": 28,
+    "topic": "Mass",
+    "level": "Medium",
+    "q": "What is 2 kg 350 g + 1 kg 750 g?",
+    "choices": [
+      "4 kg 100 g",
+      "3 kg 100 g",
+      "4 kg 000 g",
+      "3 kg 1100 g"
+    ],
+    "a": "4 kg 100 g",
+    "hint": "350 g + 750 g = 1100 g.",
+    "explanation": "2 kg + 1 kg = 3 kg. 350 g + 750 g = 1100 g = 1 kg 100 g. Total = 4 kg 100 g."
+  },
+  {
+    "id": 29,
+    "topic": "Volume",
+    "level": "Easy",
+    "q": "Convert 3 L 250 mL to millilitres.",
+    "choices": [
+      "3250 mL",
+      "3025 mL",
+      "3500 mL",
+      "300250 mL"
+    ],
+    "a": "3250 mL",
+    "hint": "1 L = 1000 mL.",
+    "explanation": "3 L = 3000 mL. 3000 mL + 250 mL = 3250 mL."
+  },
+  {
+    "id": 30,
+    "topic": "Perimeter",
+    "level": "Medium",
+    "q": "A rectangle is 12 cm long and 5 cm wide. What is its perimeter?",
+    "choices": [
+      "34 cm",
+      "17 cm",
+      "60 cm",
+      "24 cm"
+    ],
+    "a": "34 cm",
+    "hint": "Perimeter = 2 × (length + width).",
+    "explanation": "Perimeter = 12 + 5 + 12 + 5 = 34 cm."
+  },
+  {
+    "id": 31,
+    "topic": "Fractions",
+    "level": "Medium",
+    "q": "Arrange from smallest to greatest: 2/5, 2/7, 1/2, 7/10.",
+    "choices": [
+      "2/7, 2/5, 1/2, 7/10",
+      "2/5, 2/7, 1/2, 7/10",
+      "7/10, 1/2, 2/5, 2/7",
+      "2/7, 1/2, 2/5, 7/10"
+    ],
+    "a": "2/7, 2/5, 1/2, 7/10",
+    "hint": "Compare their sizes: 2/7 is less than 2/5. 1/2 is 0.5. 7/10 is 0.7.",
+    "explanation": "2/7 is about 0.286, 2/5 = 0.4, 1/2 = 0.5, 7/10 = 0.7. So the order is 2/7, 2/5, 1/2, 7/10."
+  },
+  {
+    "id": 32,
+    "topic": "Fractions",
+    "level": "Easy",
+    "q": "What is 3/8 + 2/8?",
+    "choices": [
+      "5/8",
+      "5/16",
+      "1/8",
+      "6/8"
+    ],
+    "a": "5/8",
+    "hint": "Same denominator. Add the numerators.",
+    "explanation": "3/8 + 2/8 = 5/8."
+  },
+  {
+    "id": 33,
+    "topic": "Fractions",
+    "level": "Easy",
+    "q": "What is 7/10 - 2/10?",
+    "choices": [
+      "5/10",
+      "5/20",
+      "9/10",
+      "1/2 only"
+    ],
+    "a": "5/10",
+    "hint": "Same denominator. Subtract the numerators.",
+    "explanation": "7/10 - 2/10 = 5/10. This is also equal to 1/2."
+  },
+  {
+    "id": 34,
+    "topic": "Fractions of Quantity",
+    "level": "Medium",
+    "q": "What is 1/4 of 36?",
+    "choices": [
+      "9",
+      "8",
+      "12",
+      "6"
+    ],
+    "a": "9",
+    "hint": "Divide 36 by 4.",
+    "explanation": "1/4 of 36 = 36 ÷ 4 = 9."
+  },
+  {
+    "id": 35,
+    "topic": "Fractions of Quantity",
+    "level": "Medium",
+    "q": "What is 3/5 of 40?",
+    "choices": [
+      "24",
+      "8",
+      "15",
+      "32"
+    ],
+    "a": "24",
+    "hint": "Find 1/5 first, then multiply by 3.",
+    "explanation": "1/5 of 40 = 8. So 3/5 of 40 = 8 × 3 = 24."
+  },
+  {
+    "id": 36,
+    "topic": "Comparing Fractions",
+    "level": "Medium",
+    "q": "Which fraction is greater: 5/8 or 3/4?",
+    "choices": [
+      "3/4",
+      "5/8",
+      "They are equal",
+      "Cannot compare"
+    ],
+    "a": "3/4",
+    "hint": "Change 3/4 to eighths.",
+    "explanation": "3/4 = 6/8. Since 6/8 is greater than 5/8, 3/4 is greater."
+  },
+  {
+    "id": 37,
+    "topic": "Geometry",
+    "level": "Easy",
+    "q": "Two perpendicular lines meet at what angle?",
+    "choices": [
+      "90°",
+      "45°",
+      "180°",
+      "60°"
+    ],
+    "a": "90°",
+    "hint": "Perpendicular lines form a right angle.",
+    "explanation": "Perpendicular lines meet at a right angle, which is 90°."
+  },
+  {
+    "id": 38,
+    "topic": "Geometry",
+    "level": "Easy",
+    "q": "How many degrees are there in a right angle?",
+    "choices": [
+      "90°",
+      "180°",
+      "45°",
+      "360°"
+    ],
+    "a": "90°",
+    "hint": "A right angle is like the corner of a square.",
+    "explanation": "A right angle is 90°."
+  },
+  {
+    "id": 39,
+    "topic": "Area",
+    "level": "Medium",
+    "q": "A rectangle is 12 cm long and 5 cm wide. What is its area?",
+    "choices": [
+      "60 cm²",
+      "34 cm²",
+      "17 cm²",
+      "24 cm²"
+    ],
+    "a": "60 cm²",
+    "hint": "Area = length × width.",
+    "explanation": "Area = 12 × 5 = 60 cm²."
+  },
+  {
+    "id": 40,
+    "topic": "Geometry",
+    "level": "Easy",
+    "q": "How many angles does a triangle have?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "a": "3",
+    "hint": "Tri means three.",
+    "explanation": "A triangle has 3 sides and 3 angles."
+  },
+  {
+    "id": 41,
+    "topic": "Model Word Problems",
+    "level": "Hard",
+    "q": "An office chair costs $140 more than a stool. 1 office chair and 4 stools cost $640. How much does each stool cost?",
+    "choices": [
+      "$100",
+      "$120",
+      "$140",
+      "$80"
+    ],
+    "a": "$100",
+    "hint": "Chair = stool + $140.",
+    "explanation": "Let one stool be 1 part. Chair = 1 part + $140. Total = 5 parts + $140 = $640. 5 parts = $500. 1 part = $100."
+  },
+  {
+    "id": 42,
+    "topic": "Model Word Problems",
+    "level": "Hard",
+    "q": "Emily and Carrie have 720 mL of water altogether. Emily has twice as much water as Carrie. How much must Emily give Carrie so that they have the same amount?",
+    "choices": [
+      "120 mL",
+      "240 mL",
+      "360 mL",
+      "180 mL"
+    ],
+    "a": "120 mL",
+    "hint": "Use 3 equal parts first.",
+    "explanation": "Carrie has 1 part, Emily has 2 parts. 3 parts = 720 mL, so 1 part = 240 mL. Emily has 480 mL. To make both 360 mL, Emily gives 120 mL."
+  },
+  {
+    "id": 43,
+    "topic": "Model Word Problems",
+    "level": "Hard",
+    "q": "Hassan and Raju had the same number of points. After Hassan exchanged 624 points, Raju had 5 times as many points as Hassan. How many points did Hassan have at first?",
+    "choices": [
+      "780",
+      "624",
+      "720",
+      "840"
+    ],
+    "a": "780",
+    "hint": "After exchange, Hassan has fewer points. Raju still has the original amount.",
+    "explanation": "Let Hassan first points be x. After exchanging, Hassan has x - 624. Raju has x. x = 5(x - 624). So x = 780."
+  },
+  {
+    "id": 44,
+    "topic": "Money Word Problems",
+    "level": "Medium",
+    "q": "A charity group collected $6750 on Saturday. They collected $1251 more on Sunday than on Saturday. How much did they collect on Sunday?",
+    "choices": [
+      "$8001",
+      "$5499",
+      "$7251",
+      "$7001"
+    ],
+    "a": "$8001",
+    "hint": "More means add.",
+    "explanation": "$6750 + $1251 = $8001."
+  },
+  {
+    "id": 45,
+    "topic": "Volume Word Problems",
+    "level": "Hard",
+    "q": "Tank A contained 2456 L of water. Tank A contained 130 L more than Tank B. Tank C contained 3 times as much as Tank B. How much water was there in Tanks B and C altogether?",
+    "choices": [
+      "9304 L",
+      "6978 L",
+      "4652 L",
+      "9434 L"
+    ],
+    "a": "9304 L",
+    "hint": "Find Tank B first.",
+    "explanation": "Tank B = 2456 - 130 = 2326 L. Tank C = 2326 × 3 = 6978 L. B + C = 2326 + 6978 = 9304 L."
+  },
+  {
+    "id": 46,
+    "topic": "Division Word Problems",
+    "level": "Medium",
+    "q": "Ramesh had 57 game cards. He needed 6 more cards to give each friend 7 cards. How many friends did he want to give cards to?",
+    "choices": [
+      "9",
+      "8",
+      "7",
+      "10"
+    ],
+    "a": "9",
+    "hint": "Find total cards needed first.",
+    "explanation": "Total cards needed = 57 + 6 = 63. Number of friends = 63 ÷ 7 = 9."
+  },
+  {
+    "id": 47,
+    "topic": "Model Word Problems",
+    "level": "Medium",
+    "q": "Roy and Charlie have an equal number of marbles. How many marbles must Roy give Charlie so that Charlie has 20 more marbles than Roy?",
+    "choices": [
+      "10",
+      "20",
+      "5",
+      "40"
+    ],
+    "a": "10",
+    "hint": "When Roy gives 1 marble, Charlie gains 1 and Roy loses 1. The difference changes by 2.",
+    "explanation": "To make a difference of 20, Roy must give 10 marbles because 10 + 10 = 20 difference."
+  },
+  {
+    "id": 48,
+    "topic": "Multiplication Word Problems",
+    "level": "Easy",
+    "q": "There are 4 children. Each child gets 12 stickers. There are 9 stickers left. How many stickers were there at first?",
+    "choices": [
+      "57",
+      "48",
+      "39",
+      "60"
+    ],
+    "a": "57",
+    "hint": "Find stickers given out first.",
+    "explanation": "4 × 12 = 48 stickers given out. 48 + 9 left = 57 stickers at first."
+  },
+  {
+    "id": 49,
+    "topic": "Multiplication Word Problems",
+    "level": "Medium",
+    "q": "A shop has 6 boxes of pencils. Each box has 125 pencils. There are 37 extra pencils. How many pencils are there altogether?",
+    "choices": [
+      "787",
+      "750",
+      "762",
+      "812"
+    ],
+    "a": "787",
+    "hint": "Find pencils in boxes first.",
+    "explanation": "6 × 125 = 750. 750 + 37 = 787 pencils."
+  },
+  {
+    "id": 50,
+    "topic": "Number Patterns",
+    "level": "Medium",
+    "q": "Find the next number: 3, 6, 12, 24, ___.",
+    "choices": [
+      "48",
+      "36",
+      "30",
+      "42"
+    ],
+    "a": "48",
+    "hint": "Each number is doubled.",
+    "explanation": "3 × 2 = 6, 6 × 2 = 12, 12 × 2 = 24, so 24 × 2 = 48."
+  }
+]
